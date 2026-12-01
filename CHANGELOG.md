@@ -2,7 +2,7 @@
 
 ## 0.3-draft.2026-12-01.1 — 2026-12-01
 
-Unpublished draft; no stable release or tag is introduced. Not merged yet: the maintainer approves the id by merging. Adding a field and its sentences is a contract change (§§ 3.3, 6.4).
+Unpublished draft; no stable release or tag is introduced. Adding a field and its sentences is a contract change (§§ 3.3, 6.4).
 
 - `reading.sentences` is a new optional field with two values. `simple` asks for short sentences, one idea each and about twenty words at most, in the active voice, with literal wording and the same word for the same thing. `natural` asks for sentences of ordinary length and rhythm. The field changes the wording and never the content, and sets no length. It does not decide which terms are used: `jargon` does, so `sentences: simple` and `jargon: avoid` do not contradict each other.
 - The field names no external standard. The rules are written out in its instruction sentence, drawn from controlled-language practice (ASD-STE100) and plain-language guidance (ISO 24495-1, W3C "Making Content Usable for People with Cognitive and Learning Disabilities"). Reason, from two outside sources that this draft did not reproduce: a paper reports that GPT-4 matched a named reading-level standard more often when given the standard's content than its name alone ("Standardize", [arXiv:2402.12593](https://arxiv.org/abs/2402.12593)), and one blog trial reports that a strict ASD-STE100 instruction made a model drop far more facts than a loose one ([Ghinda](https://allaboutcoding.ghinda.com/explain-to-me-in-simple-technical-english)). The second is a single informal trial. This draft ran no trial of its own.
