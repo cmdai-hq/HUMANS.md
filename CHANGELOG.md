@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3-draft.2026-12-01.1 — 2026-12-01
+
+Unpublished draft; no stable release or tag is introduced. Not merged yet: the maintainer approves the id by merging. Adding a field and its sentences is a contract change (§§ 3.3, 6.4).
+
+- `reading.sentences` is a new optional field with two values. `simple` asks for short sentences, one idea each and about twenty words at most, in the active voice, with literal wording and the same word for the same thing. `natural` sets no constraint. The field changes the wording and never the content, sets no length, and keeps the terms of the task's domain; `jargon` still decides whether they are explained.
+- The field names no external standard. The rules are written out in its instruction sentence, drawn from controlled-language practice (ASD-STE100) and plain-language guidance (ISO 24495-1, W3C "Making Content Usable for People with Cognitive and Learning Disabilities"). Reason: published trials found that a model given a standard's content follows it better than a model given its name, and that a strict controlled-language instruction made a model drop content. This draft ran no trial of its own.
+- Preference fields go from 25 to 26, and a stored variant may hold 25 of them. Group merge: `simple` if anyone sets it, otherwise `natural`.
+- A reader pinned to the previous contract revision ignores the unknown key, as § 3.10 already requires within a supported version; its writer rejects it.
+- Vectors: `projection.json` simple-sentences, `render-budget.json` guidance-simple-sentences, `group-edge-cases.json` simple-sentences-if-anyone, `compilation.json` simple-sentences, `behavior.json` simple-sentences-keep-content; both maximal profiles of `bytes.json` now carry the field; their frontmatter takes 4,259 and 7,595 bytes (§ 10).
+- Evidence, deterministic checks only: the reference suite and the structural checker. No native adapter or model trial: whether a model keeps every fact under `simple` is the pending `behavior.json` case. No plugin or other integration renders this sentence yet.
+
 ## 0.3-draft.2026-11-11.1 — 2026-11-11
 
 Unpublished draft; no stable release or tag is introduced. Two contract changes: a second frame line with four fields that get no sentence under it (§§ 6.3–6.4), and a note served to its owner's own agent only, with no word list (§ 6.2). Under owner context, the rendering changes in one case: a note that the word list used to withhold is now served. Everywhere else, the owner's own reading of a copy under `humans/` or `people/` included, the projection loses `notes` and is otherwise unchanged.
