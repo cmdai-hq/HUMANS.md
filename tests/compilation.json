@@ -166,7 +166,7 @@
     },
     {
       "id": "simple-sentences",
-      "source": "## What I read\nShort sentences, one idea in each. Keep the technical terms of my job: I know them. Do not cut content to make it shorter.\n",
+      "source": "## What I read\nShort sentences, one idea in each. Do not cut content to make it shorter.\n",
       "required_proposal_fields": {
         "reading": {
           "sentences": "simple"
