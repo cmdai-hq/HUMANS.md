@@ -4,7 +4,15 @@
 
 **Website: [humansmd.dev](https://humansmd.dev)** · Specification: [SPEC.md](SPEC.md)
 
-A file for your agents, and your colleagues' agents, to read before they spend your attention: how to write to you, when to ask you to decide, and when to interrupt you. You approve every preference, and it can include personal information you choose to share. An integration is required to load it: the [Claude Code plugin and command line](https://github.com/cmdai-hq/humans-md-plugins) load your own profile.
+A file for your agents, and your colleagues' agents, to read before they spend your attention: how to write to you, when to ask you to decide, and when to interrupt you. You approve every preference, and it can include personal information you choose to share. An integration is required to load it: [plugins](https://github.com/cmdai-hq/humans-md-plugins) for Claude Code, Codex, Cursor and other agents, and a command line, load your own profile.
+
+**Try it in Claude Code:**
+
+```sh
+claude plugin install humans-md --marketplace cmdai-hq/humans-md-plugins
+```
+
+Then run `/humans-md:compile` to write your profile, start a new session and ask what your profile says. Other agents: [install commands for each](https://humansmd.dev/#agents). If a new session quoted your profile, a star on this repository helps other people find the format.
 
 This is a complete, copyable `~/.humans/HUMANS.md` example (also [available as a file](examples/HUMANS.md)). Replace the example identity and approval date with your own:
 
